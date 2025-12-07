@@ -1,0 +1,5 @@
+{
+  "name": "StackNews",
+  "description": "A cyberpunk-styled HUD dashboard aggregating RSS feeds with real-time visualization.",
+  "requestFramePermissions": []
+}
